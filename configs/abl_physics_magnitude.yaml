@@ -1,0 +1,4 @@
+# Physics + magnitude-only focus: does direction matter?
+base: bbbc041_s.yaml
+model: {signed_focus: false}
+train: {out: runs/abl_physics_magnitude}

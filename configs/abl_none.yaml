@@ -1,0 +1,5 @@
+# Baseline: no defocus augmentation, no focus module
+base: bbbc041_s.yaml
+model: {use_focus: false}
+aug: {defocus_mode: none}
+train: {out: runs/abl_none}

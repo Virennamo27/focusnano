@@ -1,0 +1,5 @@
+# Symmetric Gaussian blur, same fields, no focus module
+base: bbbc041_s.yaml
+model: {use_focus: false}
+aug: {defocus_mode: gaussian}
+train: {out: runs/abl_gaussian}

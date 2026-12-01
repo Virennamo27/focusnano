@@ -1,0 +1,3 @@
+base: bbbc041_s.yaml
+model: {size: n}
+train: {out: runs/bbbc041_n}

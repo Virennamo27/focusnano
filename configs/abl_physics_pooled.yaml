@@ -1,0 +1,4 @@
+# Physics + signed focus pooled to one value per image: does per-location matter?
+base: bbbc041_s.yaml
+model: {pooled_focus: true}
+train: {out: runs/abl_physics_pooled}

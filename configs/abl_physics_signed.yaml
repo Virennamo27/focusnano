@@ -1,0 +1,4 @@
+# Proposed: physics + signed, per-location focus (same as bbbc041_s)
+base: bbbc041_s.yaml
+
+train: {out: runs/abl_physics_signed}

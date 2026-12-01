@@ -1,0 +1,15 @@
+# Training / evaluation only; the model itself needs just torch.
+# On a CUDA machine install torch + torchvision for your CUDA version first (pytorch.org).
+torch>=2.5
+torchvision>=0.20
+numpy
+opencv-python-headless
+pycocotools
+pyyaml
+tensorboard
+matplotlib
+# tests and export
+pytest
+onnx
+onnxruntime
+# optional: wandb, mlflow

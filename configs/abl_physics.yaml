@@ -1,0 +1,4 @@
+# Physics defocus augmentation only, no focus module
+base: bbbc041_s.yaml
+model: {use_focus: false}
+train: {out: runs/abl_physics}
