@@ -25,7 +25,7 @@ class DataCfg:
     train: str = "data/bbbc041/train.json"
     val: str = "data/bbbc041/val.json"
     test: str = "data/bbbc041/test.json"
-    cache_dir: str = ""              # e.g. data/bbbc041/cache: decoded images on disk (~9 GB), faster loading
+    cache_dir: str = ""              # e.g. data/bbbc041/cache: decoded images on disk (~7 GB), faster loading
     crop: int = 640
     workers: int = 8
     mosaic_p: float = 0.5

@@ -151,7 +151,7 @@ If it stops, fix the cause and continue with `--from <stage>`; training resumes 
 python run_all.py --from train --full                 # 300 epochs
 python run_all.py --from train --full --ablations     # the six ablations + one joint benchmark
 python run_all.py train.batch=16 train.accum=2        # smaller GPU
-python run_all.py data.cache_dir=data/bbbc041/cache   # decoded images on disk (~9 GB): faster loading
+python run_all.py data.cache_dir=data/bbbc041/cache   # decoded images on disk (~7 GB): faster loading
 ```
 
 The steps on their own:
